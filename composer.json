@@ -2,7 +2,7 @@
     "name": "anocweb/netsapiens-api-php",
     "description": "PHP SDK for NetSapiens API v2",
     "type": "library",
-    "license": "GPLv3",
+    "license": "GPL-3.0-only",
     "authors": [
         {
             "name": "Clinton Jarvis",

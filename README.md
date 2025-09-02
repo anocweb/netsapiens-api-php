@@ -241,4 +241,4 @@ Endpoints are organized by functionality:
 
 ## License
 
-GPLv3
+GPL-3.0-only
