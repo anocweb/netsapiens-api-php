@@ -1,12 +1,12 @@
 {
-    "name": "cjarvis/netsapiens-php",
-    "description": "PHP SDK for NetSapiens API v1 and v2",
+    "name": "anocweb/netsapiens-api-php",
+    "description": "PHP SDK for NetSapiens API v2",
     "type": "library",
-    "license": "proprietary",
+    "license": "GPLv3",
     "authors": [
         {
-            "name": "Chris Jarvis",
-            "email": "chris@example.com"
+            "name": "Clinton Jarvis",
+            "email": "clinton@jarvis.im"
         }
     ],
     "require": {

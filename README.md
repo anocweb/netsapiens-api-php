@@ -5,7 +5,7 @@ A PHP SDK for interacting with NetSapiens API v1 and v2.
 ## Installation
 
 ```bash
-composer require cjarvis/netsapiens-php
+composer require anocweb/netsapiens-api-php
 ```
 
 ## Usage
