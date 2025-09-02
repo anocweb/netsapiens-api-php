@@ -1,0 +1,7 @@
+/vendor/
+composer.lock
+.env
+.phpunit.result.cache
+/tests/coverage/
+.DS_Store
+Thumbs.db
